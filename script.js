@@ -1,8 +1,7 @@
 let pokemons;
 const pokemonsList = document.querySelector(".poke-list");
-
-const searchInput = document.querySelector("#search");
-let found;
+const searchInput = document.querySelector( "#search");
+let found = [];
 
 
 function createPokemonCard(pokemon){
@@ -33,12 +32,23 @@ function createPokemonCard(pokemon){
 
 
 function renderPokemons(list){
-    pokemonsList.textContent = "";
+    list.textContent = "";
     pokemons.forEach((pokemon) => {
         pokemonsList.appendChild(createPokemonCard(pokemon));
     })
     
 }
+
+// searchInput.addEventListener("input", () => {
+//  const search = searchInput.value.toLowerCase();
+//  found = pokemons.filter((pokemon) =>
+//  pokemon.name.toLowerCase().includes(search)
+//  );
+//  console.log(found);
+//  renderPokemons(found);
+// });
+
+
 
 fetch("data/pokemons.json")
 .then((response) => response.json())
