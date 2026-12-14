@@ -44,7 +44,7 @@ fetch("data/pokemons.json")
     renderPokemons(pokemons);
     // pokemons.forEach((pokemon) => {
  
-    //         const card = document.createElement("figure");
+    //         const card = document.createElement("article");
     //         card.classList.add("poke-card");
 
     //         const name = document.createElement("h2");
