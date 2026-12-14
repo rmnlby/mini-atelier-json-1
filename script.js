@@ -23,6 +23,7 @@ function createPokemonCard(pokemon){
             types.classList.add("card-type");
             types.textContent = `${pokemon.types[0]} ${pokemon.types.length == 1  ? "" : pokemon.types[1]}`;
             card.appendChild(types);
+
  
             return card
 }
