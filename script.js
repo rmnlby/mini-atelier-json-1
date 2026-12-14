@@ -58,10 +58,14 @@ fetch("data/pokemons.json")
     //         img.alt = `photo de ${pokemon.name}`;
     //         card.appendChild(img);
 
-    //         const types = document.createElement("p");
-    //         types.classList.add("card-type");
-    //         types.textContent = `${pokemon.types[0]} ${pokemon.types.length == 1  ? "" : pokemon.types[1]}`;
-    //         card.appendChild(types);    
+    //         const types = document.createElement("ul");
+    //         const typing = pokemon.types;
+    
+    //         types.forEach((type) => {
+    //         const li = document.createElement("li");
+    //         li.textContent = type;
+    //          types.appendChild(li);   
+    //     })
             
     //         pokemonsList.appendChild(card);
         
