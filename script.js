@@ -1,6 +1,9 @@
 let pokemons;
 const pokemonsList = document.querySelector(".poke-list");
 
+const searchInput = document.querySelector("#search");
+let found;
+
 
 function createPokemonCard(pokemon){
  
@@ -34,6 +37,7 @@ function renderPokemons(list){
     pokemons.forEach((pokemon) => {
         pokemonsList.appendChild(createPokemonCard(pokemon));
     })
+    
 }
 
 fetch("data/pokemons.json")
@@ -73,3 +77,4 @@ fetch("data/pokemons.json")
     //     })
     
 })
+
