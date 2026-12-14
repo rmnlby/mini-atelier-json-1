@@ -1,0 +1,46 @@
+let pokemons = [];
+const pokemonsList = document.querySelector(".poke-list");
+
+
+function createPokemonCard(pokemon){
+ 
+ 
+            const card = document.createElement("article");
+            card.classList.add("poke-card");
+
+            const name = document.createElement("h3");
+            name.classList.add("card-title");
+            name.textContent = pokemon.name;
+            card.appendChild(name);
+
+            const img = document.createElement("img");
+            img.classList.add("poke-card-img");
+            img.src = pokemon.image;
+            img.alt = `photo de ${pokemon.name}`;
+            card.appendChild(img);
+
+            const types = document.createElement("p");
+            types.classList.add("card-type");
+            types.textContent = `${pokemon.types[0]} ${pokemon.types[1]}`;
+            card.appendChild(types);
+ 
+            return card
+}
+
+
+function renderPokemons(list){
+    pokemonsList.textContent = "";
+    pokemons.forEach((pokemon) => {
+        pokemonsList.appendChild(createPokemonCard(pokemon));
+    })
+}
+
+fetch("data/pokemons.json")
+.then((response) => response.json())
+.then((data) => {
+    pokemons = data;
+    console.log(pokemons);
+    console.log(data);
+    renderPokemons(pokemons);
+    
+})
