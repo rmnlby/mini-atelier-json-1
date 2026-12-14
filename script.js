@@ -32,8 +32,8 @@ function createPokemonCard(pokemon){
 
 
 function renderPokemons(list){
-    list.textContent = "";
-    pokemons.forEach((pokemon) => {
+    pokemonslist.textContent = "";
+    list.forEach((pokemon) => {
         pokemonsList.appendChild(createPokemonCard(pokemon));
     })
     
