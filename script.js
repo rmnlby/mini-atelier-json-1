@@ -1,4 +1,4 @@
-let pokemons = [];
+let pokemons;
 const pokemonsList = document.querySelector(".poke-list");
 
 
@@ -8,7 +8,7 @@ function createPokemonCard(pokemon){
             const card = document.createElement("article");
             card.classList.add("poke-card");
 
-            const name = document.createElement("h3");
+            const name = document.createElement("h2");
             name.classList.add("card-title");
             name.textContent = pokemon.name;
             card.appendChild(name);
@@ -42,5 +42,29 @@ fetch("data/pokemons.json")
     console.log(pokemons);
     console.log(data);
     renderPokemons(pokemons);
+    // pokemons.forEach((pokemon) => {
+ 
+    //         const card = document.createElement("figure");
+    //         card.classList.add("poke-card");
+
+    //         const name = document.createElement("h2");
+    //         name.classList.add("card-title");
+    //         name.textContent = pokemon.name;
+    //         card.appendChild(name);
+
+    //         const img = document.createElement("img");
+    //         img.classList.add("poke-card-img");
+    //         img.src = pokemon.image;
+    //         img.alt = `photo de ${pokemon.name}`;
+    //         card.appendChild(img);
+
+    //         const types = document.createElement("p");
+    //         types.classList.add("card-type");
+    //         types.textContent = `${pokemon.types[0]} ${pokemon.types.length == 1  ? "" : pokemon.types[1]}`;
+    //         card.appendChild(types);    
+            
+    //         pokemonsList.appendChild(card);
+        
+    //     })
     
 })
